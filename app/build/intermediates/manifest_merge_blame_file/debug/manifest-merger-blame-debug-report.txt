@@ -1,0 +1,202 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.yourapplication4inscription"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Internet permission for API calls -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:7:5-79
+13-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:7:22-76
+14
+15    <!-- Storage permission for selecting images -->
+16    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+16-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:10:5-80
+16-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:10:22-77
+17
+18    <!-- For Android 13+ (API 33+) -->
+19    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+19-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:13:5-76
+19-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:13:22-73
+20
+21    <permission
+21-->[androidx.core:core:1.9.0] C:\Users\salma\.gradle\caches\transforms-3\6b8f70eacaea457f2c8ec8c1d2a003d3\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+22        android:name="com.example.yourapplication4inscription.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.9.0] C:\Users\salma\.gradle\caches\transforms-3\6b8f70eacaea457f2c8ec8c1d2a003d3\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.9.0] C:\Users\salma\.gradle\caches\transforms-3\6b8f70eacaea457f2c8ec8c1d2a003d3\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.example.yourapplication4inscription.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.9.0] C:\Users\salma\.gradle\caches\transforms-3\6b8f70eacaea457f2c8ec8c1d2a003d3\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.9.0] C:\Users\salma\.gradle\caches\transforms-3\6b8f70eacaea457f2c8ec8c1d2a003d3\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:15:5-61:19
+28        android:allowBackup="true"
+28-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:16:9-35
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.9.0] C:\Users\salma\.gradle\caches\transforms-3\6b8f70eacaea457f2c8ec8c1d2a003d3\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+30        android:dataExtractionRules="@xml/data_extraction_rules"
+30-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:17:9-65
+31        android:debuggable="true"
+32        android:extractNativeLibs="false"
+33        android:fullBackupContent="@xml/backup_rules"
+33-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:18:9-54
+34        android:icon="@mipmap/ic_launcher"
+34-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:19:9-43
+35        android:label="@string/app_name"
+35-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:20:9-41
+36        android:roundIcon="@mipmap/ic_launcher_round"
+36-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:21:9-54
+37        android:supportsRtl="true"
+37-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:22:9-35
+38        android:theme="@style/Theme.YourApplication4Inscription"
+38-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:23:9-65
+39        android:usesCleartextTraffic="true" >
+39-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:24:9-44
+40
+41        <!-- Login Activity - Main launcher -->
+42        <activity
+42-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:28:9-36:20
+43            android:name="com.example.yourapplication4inscription.ui.LoginActivity"
+43-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:29:13-45
+44            android:exported="true"
+44-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:30:13-36
+45            android:theme="@style/Theme.YourApplication4Inscription" >
+45-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:31:13-69
+46            <intent-filter>
+46-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:32:13-35:29
+47                <action android:name="android.intent.action.MAIN" />
+47-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:33:17-69
+47-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:33:25-66
+48
+49                <category android:name="android.intent.category.LAUNCHER" />
+49-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:34:17-77
+49-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:34:27-74
+50            </intent-filter>
+51        </activity>
+52
+53        <!-- Register Activity -->
+54        <activity
+54-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:39:9-42:72
+55            android:name="com.example.yourapplication4inscription.ui.RegisterActivity"
+55-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:40:13-48
+56            android:exported="false"
+56-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:41:13-37
+57            android:theme="@style/Theme.YourApplication4Inscription" />
+57-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:42:13-69
+58
+59        <!-- Dashboard Activity -->
+60        <activity
+60-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:45:9-48:72
+61            android:name="com.example.yourapplication4inscription.ui.DashboardActivity"
+61-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:46:13-49
+62            android:exported="false"
+62-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:47:13-37
+63            android:theme="@style/Theme.YourApplication4Inscription" />
+63-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:48:13-69
+64
+65        <!-- Upload BAC Activity -->
+66        <activity
+66-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:51:9-54:72
+67            android:name="com.example.yourapplication4inscription.ui.UploadBacActivity"
+67-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:52:13-49
+68            android:exported="false"
+68-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:53:13-37
+69            android:theme="@style/Theme.YourApplication4Inscription" />
+69-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:54:13-69
+70
+71        <!-- Upload CIN Activity -->
+72        <activity
+72-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:57:9-60:72
+73            android:name="com.example.yourapplication4inscription.ui.UploadCinActivity"
+73-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:58:13-49
+74            android:exported="false"
+74-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:59:13-37
+75            android:theme="@style/Theme.YourApplication4Inscription" />
+75-->C:\Users\salma\Downloads\APP4U\app\src\main\AndroidManifest.xml:60:13-69
+76
+77        <service
+77-->[androidx.room:room-runtime:2.6.1] C:\Users\salma\.gradle\caches\transforms-3\d9dca696cd57f776aab3234f6bf872d2\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+78            android:name="androidx.room.MultiInstanceInvalidationService"
+78-->[androidx.room:room-runtime:2.6.1] C:\Users\salma\.gradle\caches\transforms-3\d9dca696cd57f776aab3234f6bf872d2\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+79            android:directBootAware="true"
+79-->[androidx.room:room-runtime:2.6.1] C:\Users\salma\.gradle\caches\transforms-3\d9dca696cd57f776aab3234f6bf872d2\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+80            android:exported="false" />
+80-->[androidx.room:room-runtime:2.6.1] C:\Users\salma\.gradle\caches\transforms-3\d9dca696cd57f776aab3234f6bf872d2\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+81
+82        <provider
+82-->[androidx.emoji2:emoji2:1.2.0] C:\Users\salma\.gradle\caches\transforms-3\ffc9f230be04c872a4d3d8344b79f804\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+83            android:name="androidx.startup.InitializationProvider"
+83-->[androidx.emoji2:emoji2:1.2.0] C:\Users\salma\.gradle\caches\transforms-3\ffc9f230be04c872a4d3d8344b79f804\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+84            android:authorities="com.example.yourapplication4inscription.androidx-startup"
+84-->[androidx.emoji2:emoji2:1.2.0] C:\Users\salma\.gradle\caches\transforms-3\ffc9f230be04c872a4d3d8344b79f804\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+85            android:exported="false" >
+85-->[androidx.emoji2:emoji2:1.2.0] C:\Users\salma\.gradle\caches\transforms-3\ffc9f230be04c872a4d3d8344b79f804\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+86            <meta-data
+86-->[androidx.emoji2:emoji2:1.2.0] C:\Users\salma\.gradle\caches\transforms-3\ffc9f230be04c872a4d3d8344b79f804\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+87-->[androidx.emoji2:emoji2:1.2.0] C:\Users\salma\.gradle\caches\transforms-3\ffc9f230be04c872a4d3d8344b79f804\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+88                android:value="androidx.startup" />
+88-->[androidx.emoji2:emoji2:1.2.0] C:\Users\salma\.gradle\caches\transforms-3\ffc9f230be04c872a4d3d8344b79f804\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+89            <meta-data
+89-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\salma\.gradle\caches\transforms-3\8be0a2315d83ac5cc588858b646ae154\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+90-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\salma\.gradle\caches\transforms-3\8be0a2315d83ac5cc588858b646ae154\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+91                android:value="androidx.startup" />
+91-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\salma\.gradle\caches\transforms-3\8be0a2315d83ac5cc588858b646ae154\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+92            <meta-data
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+94                android:value="androidx.startup" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+95        </provider>
+96
+97        <receiver
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+98            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+99            android:directBootAware="false"
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+100            android:enabled="true"
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+101            android:exported="true"
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+102            android:permission="android.permission.DUMP" >
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+104                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+105            </intent-filter>
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+107                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+108            </intent-filter>
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+110                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+111            </intent-filter>
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+113                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salma\.gradle\caches\transforms-3\3adce4beab7a9ef561125662a0269d94\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+114            </intent-filter>
+115        </receiver>
+116    </application>
+117
+118</manifest>

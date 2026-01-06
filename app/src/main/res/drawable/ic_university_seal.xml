@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Outer Ring -->
+    <path
+        android:pathData="M120,10 a110,110 0 1,0 0,220 a110,110 0 1,0 0,-220"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2"/>
+    
+    <path
+        android:pathData="M120,20 a100,100 0 1,0 0,200 a100,100 0 1,0 0,-200"
+        android:strokeColor="#1A237E"
+        android:strokeWidth="4"/>
+
+    <!-- Shield Background -->
+    <path
+        android:pathData="M70,80 L170,80 L170,140 C170,180 120,200 120,200 C120,200 70,180 70,140 Z"
+        android:fillColor="#F5F5DC"/>
+    
+    <!-- Shield Dividers -->
+    <path
+        android:pathData="M120,80 L120,200 M70,140 L170,140"
+        android:strokeColor="#1A237E"
+        android:strokeWidth="2"/>
+
+    <!-- Quadrant 1: Book (Top Left) -->
+    <path
+        android:pathData="M80,100 L95,100 L95,120 L80,120 Z M95,100 L110,100 L110,120 L95,120 Z"
+        android:strokeColor="#1A237E"
+        android:strokeWidth="2"/>
+
+    <!-- Quadrant 2: Torch (Top Right) -->
+    <path
+        android:pathData="M145,100 L145,125 M140,100 L150,100"
+        android:strokeColor="#1A237E"
+        android:strokeWidth="2"/>
+    <path
+        android:pathData="M145,90 q-5,-10 0,-15 q5,5 0,15"
+        android:fillColor="#1A237E"/>
+
+    <!-- Quadrant 3: Globe (Bottom Left) -->
+    <path
+        android:pathData="M95,165 a10,10 0 1,0 0,0.1"
+        android:strokeColor="#1A237E"
+        android:strokeWidth="1.5"/>
+    <path
+        android:pathData="M85,165 L105,165 M95,155 L95,175"
+        android:strokeColor="#1A237E"
+        android:strokeWidth="1"/>
+
+    <!-- Quadrant 4: Laurel/Leaves (Bottom Right) -->
+    <path
+        android:pathData="M145,155 q-10,10 -10,20"
+        android:strokeColor="#1A237E"
+        android:strokeWidth="1.5"/>
+    <path
+        android:pathData="M145,155 l-5,5 m5,5 l-5,5"
+        android:strokeColor="#1A237E"
+        android:strokeWidth="1"/>
+
+    <!-- Ribbon Banner -->
+    <path
+        android:pathData="M50,70 L190,70 L180,95 L190,120 L50,120 L60,95 Z"
+        android:fillColor="#1A237E"/>
+    <!-- Banner Text Lines (Abstract) -->
+    <path
+        android:pathData="M70,95 L170,95"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2"/>
+
+</vector>

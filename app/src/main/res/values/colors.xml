@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- University Theme - Dark Blue & Gold -->
+    <color name="primary_color">#1A237E</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#283593</color>
+    <color name="accent_color">#FFD700</color>
+    <color name="accent_dark">#FFC400</color>
+    <color name="accent_light">#FFE082</color>
+    
+    <!-- Background Colors -->
+    <color name="background_color">#0D1B2A</color>
+    <color name="background_light">#1B263B</color>
+    <color name="surface_color">#1B263B</color>
+    <color name="surface_variant">#415A77</color>
+    <color name="card_background">#1B263B</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#E0E0E0</color>
+    <color name="text_hint">#B0BEC5</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_gold">#FFD700</color>
+    
+    <!-- Status Colors -->
+    <color name="success_color">#4CAF50</color>
+    <color name="error_color">#F44336</color>
+    <color name="warning_color">#FF9800</color>
+    <color name="info_color">#2196F3</color>
+    
+    <!-- Basic Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#0D47A1</color>
+    <color name="gradient_end">#1A237E</color>
+    <color name="gradient_gold_start">#FFD700</color>
+    <color name="gradient_gold_end">#FFC400</color>
+</resources>
+

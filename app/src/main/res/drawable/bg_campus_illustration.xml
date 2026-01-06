@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="300dp"
+    android:viewportWidth="400"
+    android:viewportHeight="300">
+    
+    <!-- Sky Background (Darker/Night mode style) -->
+    <path
+        android:pathData="M0,0h400v300h-400z"
+        android:fillColor="#1A237E"
+        android:fillAlpha="0.9"/>
+    
+    <!-- University Building Outline -->
+    <path
+        android:pathData="M50,200 L50,150 L100,120 L150,150 L200,100 L250,150 L300,120 L350,150 L350,200 z"
+        android:fillColor="#283593"
+        android:fillAlpha="0.5"/>
+        
+    <!-- Main Campus Building -->
+    <path
+        android:pathData="M100,300 L100,180 L200,140 L300,180 L300,300 z"
+        android:fillColor="#3949AB"
+        android:fillAlpha="0.6"/>
+        
+    <!-- Columns -->
+    <path
+        android:pathData="M130,300 L130,200 M170,300 L170,200 M230,300 L230,200 M270,300 L270,200"
+        android:strokeColor="#5C6BC0"
+        android:strokeWidth="4"/>
+        
+    <!-- Students (Abstract silhouettes) -->
+    <path
+        android:pathData="M150,280 a10,10 0 1,1 20,0 a10,30 0 0,1 -20,0"
+        android:fillColor="#FFD700"
+        android:fillAlpha="0.3"/>
+        
+    <path
+        android:pathData="M240,285 a10,10 0 1,1 20,0 a10,30 0 0,1 -20,0"
+        android:fillColor="#FFD700"
+        android:fillAlpha="0.3"/>
+        
+    <path
+        android:pathData="M190,270 a10,10 0 1,1 20,0 a10,30 0 0,1 -20,0"
+        android:fillColor="#FFD700"
+        android:fillAlpha="0.3"/>
+        
+    <!-- Gradient Overlay for smooth transition -->
+    <path
+        android:pathData="M0,0h400v300h-400z"
+        android:fillColor="@color/gradient_start"
+        android:fillAlpha="0.8"/>
+        
+</vector>

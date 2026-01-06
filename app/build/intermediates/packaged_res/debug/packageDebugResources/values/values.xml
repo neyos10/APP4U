@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_color">#FFD700</color>
+    <color name="accent_dark">#FFC400</color>
+    <color name="accent_light">#FFE082</color>
+    <color name="background_color">#0D1B2A</color>
+    <color name="background_light">#1B263B</color>
+    <color name="black">#000000</color>
+    <color name="card_background">#1B263B</color>
+    <color name="error_color">#F44336</color>
+    <color name="gradient_end">#1A237E</color>
+    <color name="gradient_gold_end">#FFC400</color>
+    <color name="gradient_gold_start">#FFD700</color>
+    <color name="gradient_start">#0D47A1</color>
+    <color name="info_color">#2196F3</color>
+    <color name="primary_color">#1A237E</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#283593</color>
+    <color name="success_color">#4CAF50</color>
+    <color name="surface_color">#1B263B</color>
+    <color name="surface_variant">#415A77</color>
+    <color name="text_gold">#FFD700</color>
+    <color name="text_hint">#B0BEC5</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#E0E0E0</color>
+    <color name="transparent">#00000000</color>
+    <color name="warning_color">#FF9800</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">YourApplication4Inscription</string>
+    <string name="bac_diploma">BAC DIPLOMA</string>
+    <string name="bac_icon">📜</string>
+    <string name="cin_icon">🆔</string>
+    <string name="cin_title">CIN (NATIONAL ID)</string>
+    <string name="decision_instruction">Check your registered email for the official decision letter.</string>
+    <string name="default_email">user@example.com</string>
+    <string name="interesting_facts">Interesting University Facts</string>
+    <string name="loading_status">Loading status...</string>
+    <string name="login">Login</string>
+    <string name="logout">LOGOUT</string>
+    <string name="more_options">More options</string>
+    <string name="not_uploaded">Not uploaded</string>
+    <string name="register">Register</string>
+    <string name="student_portal">STUDENT PORTAL</string>
+    <string name="university_logo_emoji">🎓</string>
+    <string name="upload_bac">Upload BAC Document</string>
+    <string name="upload_cin">Upload CIN Document</string>
+    <string name="view_application_status">View Application Status</string>
+    <string name="welcome_future_leader">WELCOME, FUTURE LEADER!</string>
+    <string name="your_application_journey">Your Application Journey</string>
+    <string name="your_documents">YOUR DOCUMENTS</string>
+    <style name="CustomToast">
+        <item name="android:background">@drawable/bg_card_dark</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="TextAppearance.App.TextInput" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+    </style>
+    <style name="Theme.YourApplication4Inscription" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_color</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent_color</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/background_color</item>
+        <item name="android:navigationBarColor">@color/background_color</item>
+    </style>
+    <style name="Widget.App.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/primary_color</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+    <style name="Widget.App.Button.Secondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/primary_color</item>
+        <item name="android:textColor">@color/primary_color</item>
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+    </style>
+    <style name="Widget.App.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">8dp</item>
+        <item name="cardBackgroundColor">@color/surface_color</item>
+    </style>
+    <style name="Widget.App.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/accent_color</item>
+        <item name="hintTextColor">@color/text_hint</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+    </style>
+</resources>

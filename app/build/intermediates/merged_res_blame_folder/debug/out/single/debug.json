@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\drawable_bg_button_outlined_gold.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\drawable\\bg_button_outlined_gold.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\layout_activity_upload_cin.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\layout\\activity_upload_cin.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\layout_activity_upload_bac.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\layout\\activity_upload_bac.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\drawable_bg_gradient.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\drawable\\bg_gradient.xml"
+    },
+    {
+        "merged": "com.example.yourapplication4inscription.app-merged_res-35:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.yourapplication4inscription.app-main-37:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.yourapplication4inscription.app-merged_res-35:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.yourapplication4inscription.app-main-37:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\drawable_bg_university_gradient.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\drawable\\bg_university_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\drawable_bg_button_gold.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\drawable\\bg_button_gold.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\drawable_bg_gold_gradient.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\drawable\\bg_gold_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\drawable_bg_card_dark.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\drawable\\bg_card_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\menu_dashboard_menu.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\menu\\dashboard_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\drawable_ripple_effect.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\drawable\\ripple_effect.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\layout_activity_dashboard.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\layout\\activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-merged_res-35:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\salma\\.gradle\\daemon\\8.2\\com.example.yourapplication4inscription.app-main-37:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.yourapplication4inscription.app-merged_res-35:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.yourapplication4inscription.app-main-37:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    }
+]

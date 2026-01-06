@@ -1,0 +1,203 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.yourapplication4inscription"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Internet permission for API calls -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:6:5-67
+12-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:7:5-79
+13-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:7:22-76
+14
+15    <!-- Storage permission for selecting images -->
+16    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+16-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:10:5-80
+16-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:10:22-77
+17
+18    <!-- For Android 13+ (API 33+) -->
+19    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+19-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:13:5-76
+19-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:13:22-73
+20
+21    <permission
+21-->[androidx.core:core:1.9.0] /Users/neyos/.gradle/caches/8.13/transforms/00eeb73d329f60914ee7cf1a9183d8d3/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+22        android:name="com.example.yourapplication4inscription.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.9.0] /Users/neyos/.gradle/caches/8.13/transforms/00eeb73d329f60914ee7cf1a9183d8d3/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.9.0] /Users/neyos/.gradle/caches/8.13/transforms/00eeb73d329f60914ee7cf1a9183d8d3/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.example.yourapplication4inscription.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.9.0] /Users/neyos/.gradle/caches/8.13/transforms/00eeb73d329f60914ee7cf1a9183d8d3/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.9.0] /Users/neyos/.gradle/caches/8.13/transforms/00eeb73d329f60914ee7cf1a9183d8d3/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:15:5-61:19
+28        android:allowBackup="true"
+28-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:16:9-35
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.9.0] /Users/neyos/.gradle/caches/8.13/transforms/00eeb73d329f60914ee7cf1a9183d8d3/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+30        android:dataExtractionRules="@xml/data_extraction_rules"
+30-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:17:9-65
+31        android:debuggable="true"
+32        android:extractNativeLibs="false"
+33        android:fullBackupContent="@xml/backup_rules"
+33-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:18:9-54
+34        android:icon="@mipmap/ic_launcher"
+34-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:19:9-43
+35        android:label="@string/app_name"
+35-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:20:9-41
+36        android:roundIcon="@mipmap/ic_launcher_round"
+36-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:21:9-54
+37        android:supportsRtl="true"
+37-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:22:9-35
+38        android:testOnly="true"
+39        android:theme="@style/Theme.YourApplication4Inscription"
+39-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:23:9-65
+40        android:usesCleartextTraffic="true" >
+40-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:24:9-44
+41
+42        <!-- Login Activity - Main launcher -->
+43        <activity
+43-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:28:9-36:20
+44            android:name="com.example.yourapplication4inscription.ui.LoginActivity"
+44-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:29:13-45
+45            android:exported="true"
+45-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:30:13-36
+46            android:theme="@style/Theme.YourApplication4Inscription" >
+46-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:31:13-69
+47            <intent-filter>
+47-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:32:13-35:29
+48                <action android:name="android.intent.action.MAIN" />
+48-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:33:17-69
+48-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:33:25-66
+49
+50                <category android:name="android.intent.category.LAUNCHER" />
+50-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:34:17-77
+50-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:34:27-74
+51            </intent-filter>
+52        </activity>
+53
+54        <!-- Register Activity -->
+55        <activity
+55-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:39:9-42:72
+56            android:name="com.example.yourapplication4inscription.ui.RegisterActivity"
+56-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:40:13-48
+57            android:exported="false"
+57-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:41:13-37
+58            android:theme="@style/Theme.YourApplication4Inscription" />
+58-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:42:13-69
+59
+60        <!-- Dashboard Activity -->
+61        <activity
+61-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:45:9-48:72
+62            android:name="com.example.yourapplication4inscription.ui.DashboardActivity"
+62-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:46:13-49
+63            android:exported="false"
+63-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:47:13-37
+64            android:theme="@style/Theme.YourApplication4Inscription" />
+64-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:48:13-69
+65
+66        <!-- Upload BAC Activity -->
+67        <activity
+67-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:51:9-54:72
+68            android:name="com.example.yourapplication4inscription.ui.UploadBacActivity"
+68-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:52:13-49
+69            android:exported="false"
+69-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:53:13-37
+70            android:theme="@style/Theme.YourApplication4Inscription" />
+70-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:54:13-69
+71
+72        <!-- Upload CIN Activity -->
+73        <activity
+73-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:57:9-60:72
+74            android:name="com.example.yourapplication4inscription.ui.UploadCinActivity"
+74-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:58:13-49
+75            android:exported="false"
+75-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:59:13-37
+76            android:theme="@style/Theme.YourApplication4Inscription" />
+76-->/Users/neyos/Desktop/APP4U/app/src/main/AndroidManifest.xml:60:13-69
+77
+78        <service
+78-->[androidx.room:room-runtime:2.6.1] /Users/neyos/.gradle/caches/8.13/transforms/fb16c9c2735d47120834c0f771e9c004/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+79            android:name="androidx.room.MultiInstanceInvalidationService"
+79-->[androidx.room:room-runtime:2.6.1] /Users/neyos/.gradle/caches/8.13/transforms/fb16c9c2735d47120834c0f771e9c004/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+80            android:directBootAware="true"
+80-->[androidx.room:room-runtime:2.6.1] /Users/neyos/.gradle/caches/8.13/transforms/fb16c9c2735d47120834c0f771e9c004/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+81            android:exported="false" />
+81-->[androidx.room:room-runtime:2.6.1] /Users/neyos/.gradle/caches/8.13/transforms/fb16c9c2735d47120834c0f771e9c004/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+82
+83        <provider
+83-->[androidx.emoji2:emoji2:1.2.0] /Users/neyos/.gradle/caches/8.13/transforms/e6824132ad21a51f5bd68e19997dca65/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+84            android:name="androidx.startup.InitializationProvider"
+84-->[androidx.emoji2:emoji2:1.2.0] /Users/neyos/.gradle/caches/8.13/transforms/e6824132ad21a51f5bd68e19997dca65/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+85            android:authorities="com.example.yourapplication4inscription.androidx-startup"
+85-->[androidx.emoji2:emoji2:1.2.0] /Users/neyos/.gradle/caches/8.13/transforms/e6824132ad21a51f5bd68e19997dca65/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+86            android:exported="false" >
+86-->[androidx.emoji2:emoji2:1.2.0] /Users/neyos/.gradle/caches/8.13/transforms/e6824132ad21a51f5bd68e19997dca65/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+87            <meta-data
+87-->[androidx.emoji2:emoji2:1.2.0] /Users/neyos/.gradle/caches/8.13/transforms/e6824132ad21a51f5bd68e19997dca65/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+88                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+88-->[androidx.emoji2:emoji2:1.2.0] /Users/neyos/.gradle/caches/8.13/transforms/e6824132ad21a51f5bd68e19997dca65/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+89                android:value="androidx.startup" />
+89-->[androidx.emoji2:emoji2:1.2.0] /Users/neyos/.gradle/caches/8.13/transforms/e6824132ad21a51f5bd68e19997dca65/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+90            <meta-data
+90-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/neyos/.gradle/caches/8.13/transforms/9847b446801a5990c766dd1de70e77c0/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+91                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+91-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/neyos/.gradle/caches/8.13/transforms/9847b446801a5990c766dd1de70e77c0/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+92                android:value="androidx.startup" />
+92-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/neyos/.gradle/caches/8.13/transforms/9847b446801a5990c766dd1de70e77c0/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+93            <meta-data
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+94                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+95                android:value="androidx.startup" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+96        </provider>
+97
+98        <receiver
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+99            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+100            android:directBootAware="false"
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+101            android:enabled="true"
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+102            android:exported="true"
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+103            android:permission="android.permission.DUMP" >
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+104            <intent-filter>
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+105                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+106            </intent-filter>
+107            <intent-filter>
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+108                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+109            </intent-filter>
+110            <intent-filter>
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+111                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+112            </intent-filter>
+113            <intent-filter>
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+114                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/neyos/.gradle/caches/8.13/transforms/f31e9d1da53ef96c37d73819271a7b63/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+115            </intent-filter>
+116        </receiver>
+117    </application>
+118
+119</manifest>

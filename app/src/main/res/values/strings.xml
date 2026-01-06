@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YourApplication4Inscription</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">LOGOUT</string>
+    <string name="upload_bac">Upload BAC Document</string>
+    <string name="upload_cin">Upload CIN Document</string>
+    
+    <!-- Dashboard Strings -->
+    <string name="university_logo_emoji">🎓</string>
+    <string name="student_portal">STUDENT PORTAL</string>
+    <string name="welcome_future_leader">WELCOME, FUTURE LEADER!</string>
+    <string name="default_email">user@example.com</string>
+    <string name="view_application_status">View Application Status</string>
+    <string name="your_application_journey">Your Application Journey</string>
+    <string name="decision_instruction">Check your registered email for the official decision letter.</string>
+    <string name="loading_status">Loading status...</string>
+    <string name="interesting_facts">Interesting University Facts</string>
+    <string name="your_documents">YOUR DOCUMENTS</string>
+    <string name="bac_icon">📜</string>
+    <string name="bac_diploma">BAC DIPLOMA</string>
+    <string name="cin_icon">🆔</string>
+    <string name="cin_title">CIN (NATIONAL ID)</string>
+    <string name="not_uploaded">Not uploaded</string>
+    <string name="more_options">More options</string>
+</resources>
+
+

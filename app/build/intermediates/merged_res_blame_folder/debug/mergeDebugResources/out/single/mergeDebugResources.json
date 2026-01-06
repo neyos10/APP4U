@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/layout_activity_upload_bac.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/layout/activity_upload_bac.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/drawable_bg_button_gold.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/drawable/bg_button_gold.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/drawable_ic_status_pending.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/drawable/ic_status_pending.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/drawable_bg_card_dark.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/drawable/bg_card_dark.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/drawable_bg_gold_gradient.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/drawable/bg_gold_gradient.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/drawable_bg_campus_illustration.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/drawable/bg_campus_illustration.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/drawable_ic_status_complete.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/drawable/ic_status_complete.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/drawable_bg_button_outlined_gold.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/drawable/bg_button_outlined_gold.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/xml_data_extraction_rules.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.yourapplication4inscription.app-debug-35:/drawable_ic_university_seal.xml.flat",
+        "source": "com.example.yourapplication4inscription.app-main-37:/drawable/ic_university_seal.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/drawable_ripple_effect.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/drawable/ripple_effect.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/drawable_ic_university_seal.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/drawable/ic_university_seal.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/layout_activity_upload_cin.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/layout/activity_upload_cin.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/layout_activity_register.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/layout/activity_register.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/menu_dashboard_menu.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/menu/dashboard_menu.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/layout_item_status_step.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/layout/item_status_step.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/drawable_bg_card.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/layout_activity_login.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/layout_activity_dashboard.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/drawable_bg_progress_track.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/drawable/bg_progress_track.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/drawable_bg_university_gradient.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/drawable/bg_university_gradient.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/layout_item_university_fact.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/layout/item_university_fact.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/xml_backup_rules.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-debug-35:/drawable_bg_gradient.xml.flat",
+        "source": "/Users/neyos/.gradle/daemon/8.13/com.example.yourapplication4inscription.app-main-37:/drawable/bg_gradient.xml"
+    }
+]
